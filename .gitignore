@@ -1,0 +1,12 @@
+.env
+.env.*
+*.key
+venv/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+models/
+*.gguf
+*.safetensors
+.DS_Store
